@@ -1,0 +1,7 @@
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+startCommand = "playwright install chromium && playwright install-deps && python main.py"
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 5
